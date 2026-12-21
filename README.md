@@ -1,248 +1,153 @@
 <!-- ============================================================ -->
 <!-- ไฟล์: README.md — GitHub Profile README ของ Aether40K       -->
 <!-- ไฟล์นี้จะแสดงบนหน้าโปรไฟล์ GitHub โดยอัตโนมัติ            -->
+<!-- ธีม "Ember" : พื้นมืด ไล่สีแดงเข้ม → แดง → ส้มลาวา         -->
+<!--   7f1d1d = แดงเลือดหมู, b91c1c = แดงเข้ม, f97316 = ส้มลาวา  -->
 <!-- ============================================================ -->
 
 <!-- ===== HEADER BANNER ===== -->
-<!-- ใช้ capsule-render สร้าง banner แบบ waving (คลื่นด้านล่าง) -->
-<!-- type=waving  : รูปแบบคลื่น                                  -->
-<!-- color=b91c1c : สีพื้นหลัง (แดงเข้ม)                        -->
-<!-- height=220   : ความสูงของ banner (px)                       -->
-<!-- text=AETHER40K : ข้อความหลักบน banner                       -->
-<!-- fontSize=60  : ขนาดตัวอักษรหลัก                            -->
-<!-- fontColor=ffffff : สีตัวอักษร (ขาว)                        -->
-<!-- desc=...     : ข้อความบรรยายรอง (ใต้ชื่อ)                  -->
-<!-- descAlign=50 : จัดกลางแนวนอน (%)                           -->
-<!-- descAlignY=75: ตำแหน่งแนวตั้งของ desc (%)                  -->
-<!-- descSize=20  : ขนาดตัวอักษร desc                            -->
-<!-- descColor=cccccc: สี desc (เทาอ่อน)                        -->
-<!-- animation=fadeIn: เอฟเฟกต์ค่อยๆ ปรากฏ                     -->
-<!-- fontAlign=50 : จัดกลางข้อความหลักแนวนอน (%)                -->
-<!-- fontAlignY=40: ตำแหน่งแนวตั้งของข้อความหลัก (%)            -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=b91c1c&height=220&text=AETHER40K&fontSize=60&fontColor=ffffff&desc=Fullstack%20Developer%20%7C%20Creator&descAlign=50&descAlignY=75&descSize=20&descColor=cccccc&animation=fadeIn&fontAlign=50&fontAlignY=40" width="100%"/>
+<!-- capsule-render type=waving : ขอบล่างเป็นคลื่น                 -->
+<!-- color=0:7f1d1d,50:b91c1c,100:f97316 : ไล่สี 3 จุด (ตำแหน่ง:สี) -->
+<!-- text / desc : ข้อความหลักและข้อความรอง                        -->
+<!-- animation=fadeIn : ค่อยๆ ปรากฏ                                 -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f1d1d,50:b91c1c,100:f97316&height=240&section=header&text=AETHER40K&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Rust%20%C2%B7%20Godot%20%C2%B7%20AI%20Agents%20%C2%B7%20Creator&descSize=20&descAlignY=58&descColor=ffe4d6&animation=fadeIn" width="100%"/>
 
-<!-- ===== TYPING SVG ANIMATION ===== -->
-<!-- p align="center" : จัดเนื้อหาให้อยู่กลาง                  -->
+<!-- ===== TYPING SVG ===== -->
+<!-- พิมพ์ข้อความวนไปทีละบรรทัด สีส้มลาวา ฟอนต์ Fira Code       -->
+<!-- คั่นบรรทัดด้วย ; | %7C = |, %2C = ,, %C2%B7 = ·, %E2%80%94 = — -->
 <p align="center">
-  <!-- ใช้ readme-typing-svg สร้างแอนิเมชันพิมพ์ข้อความ        -->
-  <!-- font=Fira+Code  : ฟอนต์สไตล์ coder                       -->
-  <!-- weight=700      : ความหนาตัวอักษร (bold)                 -->
-  <!-- size=18         : ขนาดตัวอักษร (px)                       -->
-  <!-- duration=2500   : ระยะเวลาพิมพ์ข้อความแต่ละบรรทัด (ms)   -->
-  <!-- pause=800       : ระยะหยุดก่อนเปลี่ยนบรรทัด (ms)         -->
-  <!-- color=b91c1c    : สีตัวอักษร (แดงเข้ม)                   -->
-  <!-- center=true     : จัดกลางแนวนอน                           -->
-  <!-- vCenter=true    : จัดกลางแนวตั้ง                          -->
-  <!-- width=700       : ความกว้าง SVG (px)                      -->
-  <!-- lines=...       : รายการข้อความที่จะพิมพ์วนไป (คั่นด้วย ;) -->
-  <!-- %7C = | (pipe), %2C = , (comma) ใน URL encoding           -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=18&amp;duration=2500&amp;pause=800&amp;color=b91c1c&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+the+future%2C+one+commit+at+a+time.;PHP+%7C+JavaScript+%7C+TypeScript+%7C+Python;React+%7C+Vue+%7C+Node.js+%7C+.NET;Docker+%7C+PostgreSQL+%7C+Linux;Never+stop+learning.+Never+stop+building." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=900&amp;color=F97316&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Forging+tools+close+to+the+metal.;Rust+%7C+Godot+%7C+TypeScript+%7C+PHP+%7C+Python;Building+with+AI+agents+%E2%80%94+Claude+%C2%B7+Codex+%C2%B7+Antigravity;Games%2C+hardware+hacks+%26+motion+graphics.;Never+stop+learning.+Never+stop+building." alt="Typing SVG"/>
 </p>
 
-<!-- ===== BADGES แถวบน: Profile Views, Followers, Twitch (badge ต้องไม่มี comment หรือบรรทัดว่างแทรกกลาง จะทำให้เบี้ยว) ===== -->
+<!-- ===== BADGES แถวบน ===== -->
+<!-- ห้ามมี comment หรือบรรทัดว่างแทรกระหว่าง badge ในบล็อกนี้ จะทำให้เบี้ยว -->
+<!-- 1) ยอดเข้าชมโปรไฟล์ 2) จำนวน Followers 3) สถานะ Twitch            -->
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Aether40K&amp;style=for-the-badge&amp;color=b91c1c&amp;labelColor=0d1117&amp;label=PROFILE+VIEWS" alt="Profile Views"/><!-- badge นับจำนวนคนที่เข้าชมโปรไฟล์ (komarev.com) -->
-<a href="https://www.github.com/Aether40K"><img src="https://img.shields.io/github/followers/Aether40K?logo=github&amp;style=for-the-badge&amp;color=b91c1c&amp;labelColor=0d1117" alt="GitHub followers"/></a><!-- badge แสดงจำนวน Followers บน GitHub -->
-<a href="https://www.twitch.tv/orionch122"><img src="https://img.shields.io/twitch/status/orionch122?logo=twitch&amp;style=for-the-badge&amp;color=b91c1c&amp;labelColor=0d1117&amp;label=TWITCH" alt="Twitch status"/></a><!-- badge สถานะ Twitch (Online/Offline) -->
+<img src="https://komarev.com/ghpvc/?username=Aether40K&amp;style=for-the-badge&amp;color=b91c1c&amp;labelColor=0d1117&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
+<a href="https://www.github.com/Aether40K"><img src="https://img.shields.io/github/followers/Aether40K?logo=github&amp;style=for-the-badge&amp;color=c2410c&amp;labelColor=0d1117" alt="GitHub followers"/></a>
+<a href="https://www.twitch.tv/orionch122"><img src="https://img.shields.io/twitch/status/orionch122?logo=twitch&amp;style=for-the-badge&amp;color=f97316&amp;labelColor=0d1117&amp;label=TWITCH" alt="Twitch status"/></a>
 </p>
 
-<!-- ===== เส้นคั่น ===== -->
----
+<!-- ===== WHOAMI ===== -->
+<!-- แนะนำตัวในรูปโค้ด Rust (code block มีสีไวยากรณ์ อ่านง่ายทั้งจอใหญ่และมือถือ) -->
+## <img src="https://api.iconify.design/lucide/flame.svg?color=%23f97316" width="22" height="22" valign="middle"/> whoami
 
-<!-- ===== ABOUT ME SECTION ===== -->
-<!-- div align="center" : จัดเนื้อหาทั้งหมดในบล็อกนี้ให้กลาง  -->
-<div align="center">
+```rust
+let orion = Developer {
+    handle:   "Aether40K",
+    alias:    "ORION40K",
+    based_in: "Thailand",
+    role:     "Fullstack Dev · Game Dev · Creator",
+    forging:  ["Emberwing", "Trenchborn", "Supply System"],
+    main:     ["Rust", "Godot", "TypeScript", "PHP", "Python"],
+    ai_crew:  ["Claude Code", "Codex", "Antigravity"],
+    learning: ["C++ (game engine)", "日本語", "Deutsch"],
+    off_duty: ["Streaming", "Motion graphics", "3D"],
+};
+```
 
-<!-- หัวข้อ About Me พร้อมไอคอน SVG จาก Iconify                 -->
-<!-- src=lucide:user.svg : ไอคอนรูปคน (Lucide icon set)         -->
-<!-- color=%23b91c1c : สีแดงเข้ม (%23 = # ใน URL encoding)      -->
-### <img src="https://api.iconify.design/lucide:user.svg?color=%23b91c1c" width="18" height="18" valign="middle"/> About Me
+<!-- ===== CURRENTLY FORGING ===== -->
+<!-- โปรเจกต์ที่กำลังทำอยู่ตอนนี้ ใช้ list แทนตาราง เพื่อให้มือถือแสดงผลได้ดี -->
+## <img src="https://api.iconify.design/lucide/hammer.svg?color=%23f97316" width="22" height="22" valign="middle"/> Currently Forging
 
-<!-- ตาราง mini 2 คอลัมน์สำหรับข้อมูลส่วนตัว                   -->
-<!-- :---: = จัดกลางคอลัมน์แรก (ไอคอน)                         -->
-<!-- :--- = จัดซ้ายคอลัมน์สอง (ข้อความ)                        -->
-| | |
-|:---:|:---|
-| <img src="https://api.iconify.design/lucide:map-pin.svg?color=%23b91c1c" width="16" height="16"/> | **Bangkok**, Thailand |
-| <img src="https://api.iconify.design/lucide:mail.svg?color=%23b91c1c" width="16" height="16"/> | [orionch2115@gmail.com](mailto:orionch2115@gmail.com) |
-| <img src="https://api.iconify.design/lucide:sparkles.svg?color=%23b91c1c" width="16" height="16"/> | Exploring **TypeScript**, **Cloud & DevOps** |
-| <img src="https://api.iconify.design/lucide:zap.svg?color=%23b91c1c" width="16" height="16"/> | Passionate about **Web** & **Creative Tech** |
+<!-- Emberwing : แอป Rust คุมฮาร์ดแวร์ทั้งเครื่อง (ไอคอน CPU) -->
+- <img src="https://api.iconify.design/lucide/cpu.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Emberwing** &nbsp;`Rust` `egui` `USB HID`<br>
+  One tray app that drives every piece of hardware in my PC: case LCD with touch, keyboards, mouse, monitor and RGB.
+  Built by reverse-engineering the vendor protocols, so a whole pile of bloated vendor apps can go.
 
-<!-- ปิด div align="center" -->
-</div>
+<!-- Trenchborn : เกม kaiju ทำด้วย Godot (ไอคอนภูเขาไฟ) -->
+- <img src="https://api.iconify.design/lucide/mountain.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Trenchborn** &nbsp;`Godot 4` `GDScript`<br>
+  An original kaiju game. You are Karuun, a basalt titan with glowing lava cracks, woken from an ocean trench to level a port city.
 
-<!-- ===== เส้นคั่น ===== -->
----
+<!-- ระบบเบิกจ่ายสิ่งอุปกรณ์ : โครงงาน PHP/MySQL (ไอคอนกล่องพัสดุ) -->
+- <img src="https://api.iconify.design/lucide/package.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Supply Requisition System** &nbsp;`PHP 8` `MySQL` `Docker`<br>
+  A web app that replaces paper requisition, loan and return forms with role-based approvals, live stock and printable reports. My capstone project.
 
-<!-- ===== TECH STACK SECTION ===== -->
-<!-- หัวข้อพร้อมไอคอนประแจ (wrench) จาก Iconify                 -->
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=%23b91c1c" width="22" height="22" valign="middle"/> Tech Stack
+<!-- AI Agent Lab : ทดลองให้ AI เล่นเกม + สร้างสกิล/เครื่องมือให้ Agent (ไอคอนบอท) -->
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%23f97316" width="16" height="16" valign="middle"/> **AI Agent Lab** &nbsp;`LLM` `MCP` `Agents`<br>
+  Making LLMs play games against each other (<a href="https://github.com/Aether40K/among-us-ai">Among Us for AI</a>, a Stardew Valley agent) and building custom skills and tools for Claude Code, Codex and Antigravity.
 
-<!-- ===== หมวด: Languages ===== -->
-<!-- details open : บล็อกที่พับ/ขยายได้ และเปิดอยู่ตั้งแต่แรก  -->
-<details open>
-<!-- summary : หัวข้อที่แสดงเมื่อพับ — กดเพื่อขยาย/ซ่อน        -->
-<!-- ไอคอน terminal = สัญลักษณ์ภาษาโปรแกรม                      -->
-<summary><b><img src="https://api.iconify.design/lucide:terminal.svg?color=%23b91c1c" width="16" height="16" valign="middle"/> Languages</b></summary>
-<!-- br : เว้นบรรทัดว่างหลัง summary เพื่อความสวยงาม            -->
-<br>
-<!-- p : บล็อกรวม badge ทุกตัว badge จะ wrap ตามความกว้าง       -->
-<p>
-<!-- badge HTML5 — กดแล้วเด้งไปเว็บ MDN ของ HTML5               -->
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/></a>
-<!-- badge CSS3 — กดแล้วเด้งไปสเปค CSS ของ W3C                  -->
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white"/></a>
-<!-- badge JavaScript — กดแล้วเด้งไป MDN JavaScript              -->
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/></a>
-<!-- badge TypeScript — กดแล้วเด้งไปเว็บ TypeScript อย่างเป็นทางการ -->
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"/></a>
-<!-- badge PHP — กดแล้วเด้งไปเว็บ PHP อย่างเป็นทางการ           -->
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white"/></a>
-<!-- badge Python — กดแล้วเด้งไปเว็บ Python อย่างเป็นทางการ     -->
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/></a>
-<!-- badge Java — กดแล้วเด้งไปเว็บ Oracle Java                   -->
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"/></a>
-<!-- badge C++ — กดแล้วเด้งไปเอกสาร Microsoft C++               -->
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"/></a>
-<!-- badge C# — กดแล้วเด้งไปเอกสาร Microsoft C#                 -->
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=csharp&amp;logoColor=white"/></a>
-</p>
-</details>
+<!-- Singularity Engine : เรียน C++ ด้วยการสร้างเกมเอนจินเอง (ไอคอนอะตอม) -->
+- <img src="https://api.iconify.design/lucide/atom.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Singularity Engine** &nbsp;`C++`<br>
+  Learning C++ the hard way: writing a game engine from scratch.
 
-<!-- ===== หมวด: Frameworks & Libraries ===== -->
-<details open>
-<!-- ไอคอน boxes = กล่องหลายใบ สื่อถึง framework/package        -->
-<summary><b><img src="https://api.iconify.design/lucide:boxes.svg?color=%23b91c1c" width="16" height="16" valign="middle"/> Frameworks & Libraries</b></summary>
-<br>
-<p>
-<!-- badge React — กดแล้วเด้งไปเว็บ React อย่างเป็นทางการ       -->
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB"/></a>
-<!-- badge Vue.js — กดแล้วเด้งไปเว็บ Vue.js อย่างเป็นทางการ    -->
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&amp;logo=vue.js&amp;logoColor=4FC08D"/></a>
-<!-- badge Node.js — กดแล้วเด้งไปเว็บ Node.js อย่างเป็นทางการ  -->
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=node.js&amp;logoColor=white"/></a>
-<!-- badge .NET — กดแล้วเด้งไปเว็บ .NET ของ Microsoft           -->
-<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"/></a>
-<!-- badge TailwindCSS — กดแล้วเด้งไปเว็บ Tailwind CSS          -->
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white"/></a>
-<!-- badge Bootstrap — กดแล้วเด้งไปเว็บ Bootstrap               -->
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white"/></a>
-<!-- badge Web3.js — กดแล้วเด้งไปเอกสาร Web3.js                 -->
-<a href="https://web3js.readthedocs.io/en/v1.7.1/#" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&amp;logo=web3.js&amp;logoColor=white"/></a>
-</p>
-</details>
+<!-- ===== ARSENAL (TECH STACK) ===== -->
+<!-- ใช้ skillicons.dev : ไอคอนสี่เหลี่ยมมุมมน ธีมมืด เรียงเป็นแถว -->
+<!-- perline = จำนวนไอคอนต่อแถว                                   -->
+## <img src="https://api.iconify.design/lucide/swords.svg?color=%23f97316" width="22" height="22" valign="middle"/> Arsenal
 
-<!-- ===== หมวด: Database & DevOps ===== -->
-<details open>
-<!-- ไอคอน database = ฐานข้อมูล                                  -->
-<summary><b><img src="https://api.iconify.design/lucide:database.svg?color=%23b91c1c" width="16" height="16" valign="middle"/> Database & DevOps</b></summary>
-<br>
-<p>
-<!-- badge MySQL — กดแล้วเด้งไปเว็บ MySQL                       -->
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/></a>
-<!-- badge PostgreSQL — กดแล้วเด้งไปเว็บ PostgreSQL             -->
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"/></a>
-<!-- badge Docker — กดแล้วเด้งไปเว็บ Docker                     -->
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/></a>
-<!-- badge Git — กดแล้วเด้งไปเว็บ Git                           -->
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white"/></a>
-<!-- badge Linux — กดแล้วเด้งไปเว็บ Linux.org                   -->
-<a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black"/></a>
-<!-- badge Ubuntu — กดแล้วเด้งไปเว็บ Ubuntu                     -->
-<a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white"/></a>
-<!-- badge Fedora — กดแล้วเด้งไปเว็บ Fedora Project             -->
-<a href="https://fedoraproject.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&amp;logo=fedora&amp;logoColor=white"/></a>
-</p>
-</details>
-
-<!-- ===== หมวด: Design & Productivity ===== -->
-<details open>
-<!-- ไอคอน palette = จานสี สื่อถึงงาน design                    -->
-<summary><b><img src="https://api.iconify.design/lucide:palette.svg?color=%23b91c1c" width="16" height="16" valign="middle"/> Design & Productivity</b></summary>
-<br>
-<p>
-<!-- badge Figma — กดแล้วเด้งไปเว็บ Figma                       -->
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&amp;logo=figma&amp;logoColor=white"/></a>
-<!-- badge Photoshop — กดแล้วเด้งไปเว็บ Adobe Photoshop        -->
-<a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&amp;logo=adobe-photoshop&amp;logoColor=white"/></a>
-<!-- badge Blender — กดแล้วเด้งไปเว็บ Blender                  -->
-<a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&amp;logo=blender&amp;logoColor=white"/></a>
-<!-- badge VS Code — กดแล้วเด้งไปเว็บ VS Code                  -->
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=visual-studio-code&amp;logoColor=white"/></a>
-<!-- badge WordPress — กดแล้วเด้งไปเว็บ WordPress               -->
-<a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&amp;logo=wordpress&amp;logoColor=white"/></a>
-<!-- badge Wix — กดแล้วเด้งไปเว็บ Wix                          -->
-<a href="https://wix.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Wix-000?style=for-the-badge&amp;logo=wix&amp;logoColor=white"/></a>
-</p>
-</details>
-
-<!-- ===== เส้นคั่น ===== -->
----
-
-<!-- ===== CONNECT WITH ME SECTION ===== -->
-<!-- หัวข้อพร้อมไอคอน share (แชร์) จาก Iconify                  -->
-## <img src="https://api.iconify.design/lucide:share-2.svg?color=%23b91c1c" width="22" height="22" valign="middle"/> Connect With Me
-
-<!-- p align="center" : จัด badge ให้อยู่กลางและ wrap ได้        -->
+<!-- แถว 1 : ภาษาโปรแกรม -->
+<h4 align="center">Languages</h4>
 <p align="center">
-<!-- badge GitHub — link ไปยัง GitHub profile ของ Aether40K     -->
-<a href="https://www.github.com/Aether40K" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a>
-<!-- badge Discord — link ไปยัง Discord user orion_i22           -->
-<a href="https://discord.com/users/orion_i22" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white"/></a>
-<!-- badge Facebook — link ไปยัง Facebook: mr.dolasak           -->
-<a href="https://www.facebook.com/mr.dolasak" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white"/></a>
-<!-- badge Instagram — link ไปยัง Instagram: mr.dolasak         -->
-<a href="https://www.instagram.com/mr.dolasak/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"/></a>
-<!-- badge YouTube — link ไปยัง YouTube channel: user-orion122  -->
-<a href="https://www.youtube.com/@user-orion122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"/></a>
-<!-- badge Twitch — link ไปยัง Twitch channel: orionch122       -->
-<a href="https://www.twitch.tv/orionch122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&amp;logo=twitch&amp;logoColor=white"/></a>
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,php,cpp,cs,html,css&amp;theme=dark&amp;perline=9" alt="Languages"/>
 </p>
 
-<!-- ===== เส้นคั่น ===== -->
----
+<!-- แถว 2 : เกม/3D และเว็บ/แบ็กเอนด์ -->
+<h4 align="center">Game · Web · Backend</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=godot,blender,react,vue,nodejs,dotnet,tailwind,mysql,postgres,docker&amp;theme=dark&amp;perline=10" alt="Game, Web and Backend"/>
+</p>
 
-<!-- ===== GITHUB STATS SECTION ===== -->
-<!-- หัวข้อพร้อมไอคอนกราฟ bar chart จาก Iconify                 -->
-## <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%23b91c1c" width="22" height="22" valign="middle"/> GitHub Stats
+<!-- แถว 3 : เครื่องมือใช้ทุกวัน -->
+<h4 align="center">Daily Drivers</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,powershell,git,github,vscode,obsidian,figma,ps&amp;theme=dark&amp;perline=8" alt="Daily drivers"/>
+</p>
 
-<!-- การ์ด Profile Details — แสดง contribution timeline เต็มความกว้าง -->
-<!-- ใช้ github-profile-summary-cards ซึ่ง verified ว่าใช้งานได้ -->
-<!-- theme=radical : ธีมสีเข้มให้เข้ากับโปรไฟล์             -->
-<!-- width=98% : เกือบเต็มความกว้าง (เว้น margin ให้หน้าดูโล่ง)  -->
+<!-- แถว 4 : AI Agent ที่ใช้ทำงาน (skillicons ไม่มีไอคอนเหล่านี้ จึงใช้ shields.io) -->
+<!-- badge พื้นมืด 1c1917 + โลโก้สีแบรนด์ ให้ดูเป็นชุดเดียวกัน            -->
+<!-- Codex กับ Remotion ไม่มีโลโก้ใน shields จึงฝัง SVG (base64) จาก Iconify แทน -->
+<h4 align="center">AI Crew</h4>
+<p align="center">
+<a href="https://www.anthropic.com/claude-code" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Claude_Code-1c1917?style=for-the-badge&amp;logo=claude&amp;logoColor=D97757" alt="Claude Code"/></a>
+<a href="https://openai.com/codex/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Codex-1c1917?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNMjAuNTYyIDEwLjE4OGMuMjUtLjY4OC4zMTMtMS4zNzYuMjUtMi4wNjNjLS4wNjItLjY4Ny0uMzEyLTEuMzc1LS42MjUtMmMtLjU2Mi0uOTM3LTEuMzc1LTEuNjg3LTIuMzEyLTIuMTI1Yy0xLS40MzctMi4wNjMtLjU2Mi0zLjEyNS0uMzEyYy0uNS0uNS0xLjA2My0uOTM4LTEuNjg4LTEuMjVTMTEuNjg3IDIgMTEgMmE1LjE3IDUuMTcgMCAwIDAtMyAuOTM4Yy0uODc1LjYyNC0xLjUgMS41LTEuODEzIDIuNWMtLjc1LjE4Ny0xLjM3NS41LTIgLjg3NWMtLjU2Mi40MzctMSAxLTEuMzc1IDEuNTYyYy0uNTYyLjkzOC0uNzUgMi0uNjI1IDMuMDYzYTUuNDQgNS40NCAwIDAgMCAxLjI1IDIuODc0YTQuNyA0LjcgMCAwIDAtLjI1IDIuMDYzYy4wNjMuNjg4LjMxMyAxLjM3NS42MjUgMmMuNTYzLjkzOCAxLjM3NSAxLjY4OCAyLjMxMyAyLjEyNWMxIC40MzggMi4wNjIuNTYzIDMuMTI1LjMxM2MuNS41IDEuMDYyLjkzNyAxLjY4NyAxLjI1UzEyLjMxMiAyMiAxMyAyMmE1LjE3IDUuMTcgMCAwIDAgMy0uOTM3Yy44NzUtLjYyNSAxLjUtMS41IDEuODEyLTIuNWE0LjU0IDQuNTQgMCAwIDAgMS45MzgtLjg3NWMuNTYyLS40MzggMS4wNjItLjkzOCAxLjM3NS0xLjU2M2MuNTYyLS45MzcuNzUtMiAuNjI1LTMuMDYyYy0uMTI1LTEuMDYzLS41LTIuMDYzLTEuMTg4LTIuODc2bS03LjUgMTAuNWMtMSAwLTEuNzUtLjMxMy0yLjQzNy0uODc1YzAgMCAuMDYyLS4wNjMuMTI1LS4wNjNsNC0yLjMxMmEuNS41IDAgMCAwIC4yNS0uMjVhLjU3LjU3IDAgMCAwIC4wNjItLjMxM1YxMS4yNWwxLjY4OCAxdjQuNjI1YTMuNjg1IDMuNjg1IDAgMCAxLTMuNjg4IDMuODEzTTUgMTcuMjVjLS40MzgtLjc1LS42MjUtMS42MjUtLjQzOC0yLjVjMCAwIC4wNjMuMDYzLjEyNS4wNjNsNCAyLjMxMmEuNTYuNTYgMCAwIDAgLjMxMy4wNjNjLjEyNSAwIC4yNSAwIC4zMTItLjA2M2w0Ljg3NS0yLjgxMnYxLjkzN2wtNC4wNjIgMi4zNzVBMy43IDMuNyAwIDAgMSA3LjMxMiAxOWMtMS0uMjUtMS44MTItLjg3NS0yLjMxMi0xLjc1TTMuOTM3IDguNTYzYTMuOCAzLjggMCAwIDEgMS45MzgtMS42MjZ2NC43NTFjMCAuMTI0IDAgLjI1LjA2Mi4zMTJhLjUuNSAwIDAgMCAuMjUuMjVsNC44NzUgMi44MTNsLTEuNjg3IDFsLTQtMi4zMTNhMy43IDMuNyAwIDAgMS0xLjc1LTIuMjVjLS4yNS0uOTM3LS4xODgtMi4wNjIuMzEyLTIuOTM3TTE3Ljc1IDExLjc1bC00Ljg3NS0yLjgxMmwxLjY4Ny0xbDQgMi4zMTJjLjYyNS4zNzUgMS4xMjUuODc1IDEuNDM4IDEuNXMuNSAxLjMxMy40MzcgMi4wNjNhMy43IDMuNyAwIDAgMS0uNzUgMS45MzdjLS40MzcuNTYzLTEgMS0xLjY4NyAxLjI1di00Ljc1YzAtLjEyNSAwLS4yNS0uMDYzLS4zMTJjMCAwLS4wNjItLjEyNi0uMTg3LS4xODhtMS42ODctMi41cy0uMDYyLS4wNjItLjEyNS0uMDYybC00LTIuMzEzYy0uMTI1LS4wNjItLjE4Ny0uMDYyLS4zMTItLjA2MnMtLjI1IDAtLjMxMy4wNjJMOS44MTIgOS42ODhWNy43NWw0LjA2My0yLjM3NWMuNjI1LS4zNzUgMS4zMTItLjUgMi4wNjItLjVjLjY4OCAwIDEuMzc1LjI1IDIgLjY4OGMuNTYzLjQzNyAxLjA2MyAxIDEuMzEzIDEuNjI1cy4zMTIgMS4zNzUuMTg3IDIuMDYybS0xMC41IDMuNWwtMS42ODctMVY3LjA2M2MwLS42ODguMTg3LTEuNDM4LjU2Mi0yQzguMTg3IDQuNDM4IDguNzUgNCA5LjM3NSAzLjY4OGEzLjM3IDMuMzcgMCAwIDEgMi4wNjItLjMxM2MuNjg4LjA2MyAxLjM3NS4zNzUgMS45MzguODEzYzAgMC0uMDYzLjA2Mi0uMTI1LjA2MmwtNCAyLjMxM2EuNS41IDAgMCAwLS4yNS4yNWMtLjA2My4xMjUtLjA2My4xODctLjA2My4zMTJ6bS44NzUtMkwxMiA5LjVsMi4xODcgMS4yNXYyLjVMMTIgMTQuNWwtMi4xODgtMS4yNXoiLz48L3N2Zz4%3D" alt="Codex"/></a>
+<a href="https://antigravity.google/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Antigravity-1c1917?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8E75B2" alt="Antigravity"/></a>
+<a href="https://modelcontextprotocol.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/MCP-1c1917?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP"/></a>
+</p>
+
+<!-- แถว 5 : เครื่องมือสายครีเอเตอร์ (ตัดต่อ สตรีม วาดรูป) -->
+<h4 align="center">Creator Tools</h4>
+<p align="center">
+<a href="https://www.blackmagicdesign.com/products/davinciresolve" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/DaVinci_Resolve-1c1917?style=for-the-badge&amp;logo=davinciresolve&amp;logoColor=FFB000" alt="DaVinci Resolve"/></a>
+<a href="https://obsproject.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/OBS_Studio-1c1917?style=for-the-badge&amp;logo=obsstudio&amp;logoColor=white" alt="OBS Studio"/></a>
+<a href="https://www.remotion.dev/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Remotion-1c1917?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBCODRGMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjIiIGQ9Im0xMi4yOTYgMy40NjRsMy4wMiAzLjk1Nk0yMC4yIDZMMyAxMWwtLjktMi40Yy0uMy0xLjEuMy0yLjIgMS4zLTIuNWwxMy41LTRjMS4xLS4zIDIuMi4zIDIuNSAxLjN6TTMgMTFoMTh2OGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMnptMy4xOC01LjcyNGwzLjEgMy44OTkiLz48L3N2Zz4%3D" alt="Remotion"/></a>
+<a href="https://krita.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Krita-1c1917?style=for-the-badge&amp;logo=krita&amp;logoColor=3BABFF" alt="Krita"/></a>
+</p>
+
+<!-- ===== GITHUB STATS ===== -->
+<!-- github-profile-summary-cards (ทดสอบแล้วว่าใช้ได้) ธีม radical -->
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%23f97316" width="22" height="22" valign="middle"/> Stats
+
+<!-- การ์ด Profile Details : timeline การ contribute เต็มความกว้าง -->
 <p align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aether40K&amp;theme=radical" alt="Profile Details" width="98%"/>
 </p>
 
-<!-- แถวที่ 1: Stats + Repos Per Language (2 การ์ดเคียงกัน 48%+48%) -->
-<!-- การใช้ 48% แทน 50% เพื่อเว้นช่องว่างเล็กน้อยระหว่างการ์ด  -->
+<!-- การ์ด Stats + ช่วงเวลาที่ commit เคียงกัน (48% + 48%)              -->
+<!-- utcOffset=7 : แสดงเวลาตามเวลาไทย                                   -->
+<!-- (ไม่ใช้การ์ดภาษา เพราะ repo ยังไม่มีภาษาให้นับ การ์ดจะขึ้นว่าง)   -->
 <p align="center">
-<!-- การ์ด Stats — แสดงยอด commits, PRs, issues, stars รวม      -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aether40K&amp;theme=radical" width="48%"/>
-<!-- การ์ด Repos Per Language — แสดงสัดส่วนภาษาจาก repo ทั้งหมด -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aether40K&amp;theme=radical" width="48%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aether40K&amp;theme=radical" alt="Stats" width="48%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aether40K&amp;theme=radical&amp;utcOffset=7" alt="Productive Time" width="48%"/>
 </p>
 
-<!-- แถวที่ 2: Most Commit Language + Productive Time (2 การ์ด) -->
+<!-- ===== CONNECT ===== -->
+<!-- ลิงก์โซเชียล : badge พื้นมืด + โลโก้สีแบรนด์ ชุดเดียวกับ AI Crew -->
+## <img src="https://api.iconify.design/lucide/radio-tower.svg?color=%23f97316" width="22" height="22" valign="middle"/> Find Me
+
 <p align="center">
-<!-- การ์ด Most Commit Language — ภาษาที่ใช้ commit มากที่สุด  -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aether40K&amp;theme=radical" width="48%"/>
-<!-- การ์ด Productive Time — ช่วงเวลาที่ active บน GitHub มากสุด -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aether40K&amp;theme=radical" width="48%"/>
+<a href="https://www.youtube.com/@user-orion122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-1c1917?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" alt="YouTube"/></a>
+<a href="https://www.twitch.tv/orionch122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Twitch-1c1917?style=for-the-badge&amp;logo=twitch&amp;logoColor=9146FF" alt="Twitch"/></a>
+<a href="https://discord.com/users/orion_i22" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-1c1917?style=for-the-badge&amp;logo=discord&amp;logoColor=5865F2" alt="Discord"/></a>
+<a href="https://www.facebook.com/mr.dolasak" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-1c1917?style=for-the-badge&amp;logo=facebook&amp;logoColor=1877F2" alt="Facebook"/></a>
+<a href="https://www.instagram.com/mr.dolasak/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-1c1917?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram"/></a>
+<a href="mailto:orionch2115@gmail.com"><img src="https://img.shields.io/badge/Email-1c1917?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email"/></a>
 </p>
 
-<!-- กราฟ Contribution Chart ประจำปี (ghchart.rshah.org)         -->
-<!-- b91c1c คือสีของ contribution squares (แดงเข้ม)              -->
-<!-- width=98% : กว้างเกือบเต็ม                                  -->
+<!-- ===== FOOTER ===== -->
+<!-- ข้อความปิดท้าย + คลื่นไล่สีกลับด้าน (section=footer) -->
 <p align="center">
-<img src="https://ghchart.rshah.org/b91c1c/Aether40K" alt="Contribution Chart" width="98%"/>
+  <sub><i>Forged in the dark, cooled in lava. &nbsp;·&nbsp; Thanks for stopping by.</i></sub>
 </p>
 
-<!-- ===== เส้นคั่น ===== -->
----
-
-<!-- ===== FOOTER WAVE ===== -->
-<!-- capsule-render แบบ waving section=footer = คลื่นปิดท้าง    -->
-<!-- คล้าย header แต่ section=footer จะกลับด้าน (คลื่นด้านบน)  -->
-<!-- height=100 : ความสูงน้อยกว่า header เพราะเป็นแค่ตกแต่ง    -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=b91c1c&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:b91c1c,100:7f1d1d&height=110&section=footer" width="100%"/>
