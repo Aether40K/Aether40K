@@ -53,7 +53,6 @@ let orion = Developer {
 <!-- Emberwing : แอป Rust คุมฮาร์ดแวร์ทั้งเครื่อง (ไอคอน CPU) -->
 - <img src="https://api.iconify.design/lucide/cpu.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Emberwing** &nbsp;`Rust` `egui` `USB HID`<br>
   One tray app that drives every piece of hardware in my PC: case LCD with touch, keyboards, mouse, monitor and RGB.
-  Built by reverse-engineering the vendor protocols, so a whole pile of bloated vendor apps can go.
 
 <!-- Trenchborn : เกม kaiju ทำด้วย Godot (ไอคอนภูเขาไฟ) -->
 - <img src="https://api.iconify.design/lucide/mountain.svg?color=%23f97316" width="16" height="16" valign="middle"/> **Trenchborn** &nbsp;`Godot 4` `GDScript`<br>
