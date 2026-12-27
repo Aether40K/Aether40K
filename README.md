@@ -132,12 +132,13 @@ let orion = Developer {
 
 <!-- ===== CONNECT ===== -->
 <!-- ลิงก์โซเชียล : badge พื้นมืด + โลโก้สีแบรนด์ ชุดเดียวกับ AI Crew -->
+<!-- Discord ไม่มีลิงก์ : discord.com/users/ ใช้ได้เฉพาะ User ID ตัวเลข จึงแสดงชื่อผู้ใช้แทน (__ ใน URL = _) -->
 ## <img src="https://api.iconify.design/lucide/radio-tower.svg?color=%23f97316" width="22" height="22" valign="middle"/> Find Me
 
 <p align="center">
 <a href="https://www.youtube.com/@user-orion122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-1c1917?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" alt="YouTube"/></a>
 <a href="https://www.twitch.tv/orionch122" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Twitch-1c1917?style=for-the-badge&amp;logo=twitch&amp;logoColor=9146FF" alt="Twitch"/></a>
-<a href="https://discord.com/users/orion_i22" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Discord-1c1917?style=for-the-badge&amp;logo=discord&amp;logoColor=5865F2" alt="Discord"/></a>
+<img src="https://img.shields.io/badge/Discord:_orion__i22-1c1917?style=for-the-badge&amp;logo=discord&amp;logoColor=5865F2" alt="Discord: orion_i22"/>
 <a href="https://www.facebook.com/mr.dolasak" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-1c1917?style=for-the-badge&amp;logo=facebook&amp;logoColor=1877F2" alt="Facebook"/></a>
 <a href="https://www.instagram.com/mr.dolasak/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-1c1917?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram"/></a>
 <a href="mailto:orionch2115@gmail.com"><img src="https://img.shields.io/badge/Email-1c1917?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email"/></a>
